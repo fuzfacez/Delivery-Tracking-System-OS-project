@@ -1,0 +1,13 @@
+# Скомпилированные файлы
+*.o
+*.out
+*.exe
+
+# Временные файлы
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
